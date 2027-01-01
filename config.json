@@ -1,0 +1,10 @@
+{
+  "welcome": "Welcome {name}! Please read the rules.",
+  "keywords": {
+    "price": "Our plans start at $29/month.",
+    "help": "Send /start to see what I can do.",
+    "demo": "Book a demo: https://example.com/demo"
+  },
+  "flood_limit": 5,
+  "flood_window": 10
+}
